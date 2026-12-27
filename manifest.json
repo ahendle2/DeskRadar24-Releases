@@ -1,0 +1,16 @@
+{
+  "display": {
+    "version": "1.0.1",
+    "file": "display-1.0.1.bin",
+    "size": 1482156,
+    "crc32": "c20985dd"
+  },
+  "c6": {
+    "version": "1.0.1",
+    "file": "c6-1.0.1.bin",
+    "size": 1170944,
+    "crc32": "238fe33f"
+  },
+  "notes": "Software Update page, WiFi scan fix when the saved network is gone, chip temperature on System Status.",
+  "date": "2026-12-27"
+}
